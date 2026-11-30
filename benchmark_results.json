@@ -1,0 +1,47 @@
+{
+  "overall_token_savings_percent": 94.56,
+  "average_speedup_factor": 4366.7,
+  "total_without_meko_tokens": 44500,
+  "total_with_meko_tokens": 2420,
+  "scenarios": [
+    {
+      "scenario_id": "SCEN-01",
+      "scenario_name": "Webhook HMAC Signature Ingress Mismatch",
+      "category": "API Gateway / Security",
+      "without_meko_tokens": 14200,
+      "with_meko_tokens": 880,
+      "token_reduction_pct": 93.8,
+      "without_meko_latency_ms": 4200.0,
+      "with_meko_latency_ms": 0.8,
+      "latency_reduction_pct": 99.98,
+      "resolution_verified": true,
+      "similarity_score": 0.8054
+    },
+    {
+      "scenario_id": "SCEN-02",
+      "scenario_name": "PostgreSQL Connection Pool Starvation in Async Coroutines",
+      "category": "Database Infrastructure",
+      "without_meko_tokens": 16800,
+      "with_meko_tokens": 880,
+      "token_reduction_pct": 94.76,
+      "without_meko_latency_ms": 5100.0,
+      "with_meko_latency_ms": 0.5,
+      "latency_reduction_pct": 99.99,
+      "resolution_verified": true,
+      "similarity_score": 0.8081
+    },
+    {
+      "scenario_id": "SCEN-03",
+      "scenario_name": "Cross-Region OAuth JWT NTP Clock Skew",
+      "category": "Distributed Identity / Auth",
+      "without_meko_tokens": 13500,
+      "with_meko_tokens": 660,
+      "token_reduction_pct": 95.11,
+      "without_meko_latency_ms": 3800.0,
+      "with_meko_latency_ms": 0.5,
+      "latency_reduction_pct": 99.99,
+      "resolution_verified": true,
+      "similarity_score": null
+    }
+  ]
+}
